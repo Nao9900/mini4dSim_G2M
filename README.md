@@ -299,3 +299,15 @@ mini4dSim/
   - 最新の NVIDIA ドライバ（570 以上 / CUDA 12.8 対応）へ更新したうえで `uv sync --extra cu128` を実行してください。
 - **GPU がない環境やノート PC で OpenGL / CUDA エラーが出る**
   - `--backend cpu` を指定して起動してください。
+
+---
+
+## 10. クレジット・著作権表示（Credits & Third-Party Notices）
+
+- **3D コースモデル（`assets/courses/oval_home_cad.obj` / `.mtl` および派生コリジョン）**
+  - 作品名：ミニ四駆 オーバルホームサーキット3Dモデル
+  - 制作者：ぜる 氏
+  - 配布元：ニコニ立体 ([https://3d.nicovideo.jp/works/td86890](https://3d.nicovideo.jp/works/td86890), `td86890`)
+  - 物理シミュレータ用に座標変換・三角面化・コリジョン抽出を行って利用しています。
+- **参考ハードウェア仕様**：[`keimyojizai/mini4wd-motor-driver`](https://github.com/keimyojizai/mini4wd-motor-driver/)
+- **商標注記**：「ミニ四駆」「オーバルホームサーキット」「MA シャーシ」等は株式会社タミヤの登録商標・製品です。詳細は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) をご覧ください。
