@@ -1,0 +1,3775 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="oval_home_circuit_walls">
+  <link name="course_base">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="50.0" />
+      <inertia ixx="10.0" ixy="0" ixz="0" iyy="10.0" iyz="0" izz="10.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000000 -0.359000 0.025000" rpy="0.000000 0.000000 0.000000" />
+      <geometry>
+        <box size="0.961500 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_bot_w_in">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 -0.359000 0.025000" rpy="0.000000 0.000000 0.000000" />
+      <geometry>
+        <box size="0.961500 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.000000 -0.481000 0.025000" rpy="0.000000 0.000000 0.000000" />
+      <geometry>
+        <box size="0.961500 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_bot_w_div">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 -0.481000 0.025000" rpy="0.000000 0.000000 0.000000" />
+      <geometry>
+        <box size="0.961500 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.000000 -0.603000 0.025000" rpy="0.000000 0.000000 0.000000" />
+      <geometry>
+        <box size="0.961500 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_bot_w_out">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.000000 -0.603000 0.025000" rpy="0.000000 0.000000 0.000000" />
+      <geometry>
+        <box size="0.961500 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.503429 -0.357464 0.025000" rpy="0.000000 0.000000 0.065450" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_0">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.503429 -0.357464 0.025000" rpy="0.000000 0.000000 0.065450" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.511392 -0.478942 0.025000" rpy="0.000000 0.000000 0.065450" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_0">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.511392 -0.478942 0.025000" rpy="0.000000 0.000000 0.065450" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.519354 -0.600421 0.025000" rpy="0.000000 0.000000 0.065450" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_0">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.519354 -0.600421 0.025000" rpy="0.000000 0.000000 0.065450" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.549887 -0.351348 0.025000" rpy="0.000000 0.000000 0.196350" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_1">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.549887 -0.351348 0.025000" rpy="0.000000 0.000000 0.196350" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.573638 -0.470748 0.025000" rpy="0.000000 0.000000 0.196350" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_1">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.573638 -0.470748 0.025000" rpy="0.000000 0.000000 0.196350" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.597388 -0.590147 0.025000" rpy="0.000000 0.000000 0.196350" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_1">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.597388 -0.590147 0.025000" rpy="0.000000 0.000000 0.196350" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.595150 -0.339220 0.025000" rpy="0.000000 0.000000 0.327249" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_2">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.595150 -0.339220 0.025000" rpy="0.000000 0.000000 0.327249" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.634281 -0.454498 0.025000" rpy="0.000000 0.000000 0.327249" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_2">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.634281 -0.454498 0.025000" rpy="0.000000 0.000000 0.327249" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.673413 -0.569776 0.025000" rpy="0.000000 0.000000 0.327249" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_2">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.673413 -0.569776 0.025000" rpy="0.000000 0.000000 0.327249" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.638442 -0.321288 0.025000" rpy="0.000000 0.000000 0.458149" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_3">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.638442 -0.321288 0.025000" rpy="0.000000 0.000000 0.458149" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.692285 -0.430472 0.025000" rpy="0.000000 0.000000 0.458149" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_3">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.692285 -0.430472 0.025000" rpy="0.000000 0.000000 0.458149" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.746129 -0.539656 0.025000" rpy="0.000000 0.000000 0.458149" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_3">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.746129 -0.539656 0.025000" rpy="0.000000 0.000000 0.458149" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.679023 -0.297858 0.025000" rpy="0.000000 0.000000 0.589049" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_4">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.679023 -0.297858 0.025000" rpy="0.000000 0.000000 0.589049" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.746657 -0.399081 0.025000" rpy="0.000000 0.000000 0.589049" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_4">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.746657 -0.399081 0.025000" rpy="0.000000 0.000000 0.589049" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.814292 -0.500303 0.025000" rpy="0.000000 0.000000 0.589049" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_4">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.814292 -0.500303 0.025000" rpy="0.000000 0.000000 0.589049" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.716198 -0.269333 0.025000" rpy="0.000000 0.000000 0.719948" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_5">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.716198 -0.269333 0.025000" rpy="0.000000 0.000000 0.719948" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.796466 -0.360861 0.025000" rpy="0.000000 0.000000 0.719948" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_5">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.796466 -0.360861 0.025000" rpy="0.000000 0.000000 0.719948" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.876734 -0.452389 0.025000" rpy="0.000000 0.000000 0.719948" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_5">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.876734 -0.452389 0.025000" rpy="0.000000 0.000000 0.719948" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.749333 -0.236198 0.025000" rpy="0.000000 0.000000 0.850848" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_6">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.749333 -0.236198 0.025000" rpy="0.000000 0.000000 0.850848" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.840861 -0.316466 0.025000" rpy="0.000000 0.000000 0.850848" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_6">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.840861 -0.316466 0.025000" rpy="0.000000 0.000000 0.850848" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.932389 -0.396734 0.025000" rpy="0.000000 0.000000 0.850848" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_6">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.932389 -0.396734 0.025000" rpy="0.000000 0.000000 0.850848" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.777858 -0.199023 0.025000" rpy="0.000000 0.000000 0.981748" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_7">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.777858 -0.199023 0.025000" rpy="0.000000 0.000000 0.981748" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.879081 -0.266657 0.025000" rpy="0.000000 0.000000 0.981748" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_7">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.879081 -0.266657 0.025000" rpy="0.000000 0.000000 0.981748" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.980303 -0.334292 0.025000" rpy="0.000000 0.000000 0.981748" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_7">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.980303 -0.334292 0.025000" rpy="0.000000 0.000000 0.981748" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.801288 -0.158442 0.025000" rpy="0.000000 0.000000 1.112647" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_8">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.801288 -0.158442 0.025000" rpy="0.000000 0.000000 1.112647" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.910472 -0.212285 0.025000" rpy="0.000000 0.000000 1.112647" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_8">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.910472 -0.212285 0.025000" rpy="0.000000 0.000000 1.112647" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.019656 -0.266129 0.025000" rpy="0.000000 0.000000 1.112647" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_8">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.019656 -0.266129 0.025000" rpy="0.000000 0.000000 1.112647" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.819220 -0.115150 0.025000" rpy="0.000000 0.000000 1.243547" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_9">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.819220 -0.115150 0.025000" rpy="0.000000 0.000000 1.243547" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.934498 -0.154281 0.025000" rpy="0.000000 0.000000 1.243547" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_9">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.934498 -0.154281 0.025000" rpy="0.000000 0.000000 1.243547" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.049776 -0.193413 0.025000" rpy="0.000000 0.000000 1.243547" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_9">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.049776 -0.193413 0.025000" rpy="0.000000 0.000000 1.243547" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.831348 -0.069887 0.025000" rpy="0.000000 0.000000 1.374447" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_10">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.831348 -0.069887 0.025000" rpy="0.000000 0.000000 1.374447" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.950748 -0.093638 0.025000" rpy="0.000000 0.000000 1.374447" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_10">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.950748 -0.093638 0.025000" rpy="0.000000 0.000000 1.374447" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.070147 -0.117388 0.025000" rpy="0.000000 0.000000 1.374447" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_10">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.070147 -0.117388 0.025000" rpy="0.000000 0.000000 1.374447" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.837464 -0.023429 0.025000" rpy="0.000000 0.000000 1.505346" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_11">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.837464 -0.023429 0.025000" rpy="0.000000 0.000000 1.505346" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.958942 -0.031392 0.025000" rpy="0.000000 0.000000 1.505346" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_11">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.958942 -0.031392 0.025000" rpy="0.000000 0.000000 1.505346" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.080421 -0.039354 0.025000" rpy="0.000000 0.000000 1.505346" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_11">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.080421 -0.039354 0.025000" rpy="0.000000 0.000000 1.505346" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.837464 0.023429 0.025000" rpy="0.000000 0.000000 1.636246" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_12">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.837464 0.023429 0.025000" rpy="0.000000 0.000000 1.636246" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.958942 0.031392 0.025000" rpy="0.000000 0.000000 1.636246" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_12">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.958942 0.031392 0.025000" rpy="0.000000 0.000000 1.636246" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.080421 0.039354 0.025000" rpy="0.000000 0.000000 1.636246" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_12">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.080421 0.039354 0.025000" rpy="0.000000 0.000000 1.636246" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.831348 0.069887 0.025000" rpy="0.000000 0.000000 1.767146" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_13">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.831348 0.069887 0.025000" rpy="0.000000 0.000000 1.767146" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.950748 0.093638 0.025000" rpy="0.000000 0.000000 1.767146" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_13">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.950748 0.093638 0.025000" rpy="0.000000 0.000000 1.767146" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.070147 0.117388 0.025000" rpy="0.000000 0.000000 1.767146" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_13">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.070147 0.117388 0.025000" rpy="0.000000 0.000000 1.767146" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.819220 0.115150 0.025000" rpy="0.000000 0.000000 1.898046" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_14">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.819220 0.115150 0.025000" rpy="0.000000 0.000000 1.898046" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.934498 0.154281 0.025000" rpy="0.000000 0.000000 1.898046" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_14">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.934498 0.154281 0.025000" rpy="0.000000 0.000000 1.898046" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.049776 0.193413 0.025000" rpy="0.000000 0.000000 1.898046" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_14">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.049776 0.193413 0.025000" rpy="0.000000 0.000000 1.898046" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.801288 0.158442 0.025000" rpy="0.000000 0.000000 2.028945" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_15">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.801288 0.158442 0.025000" rpy="0.000000 0.000000 2.028945" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.910472 0.212285 0.025000" rpy="0.000000 0.000000 2.028945" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_15">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.910472 0.212285 0.025000" rpy="0.000000 0.000000 2.028945" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="1.019656 0.266129 0.025000" rpy="0.000000 0.000000 2.028945" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_15">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.019656 0.266129 0.025000" rpy="0.000000 0.000000 2.028945" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.777858 0.199023 0.025000" rpy="0.000000 0.000000 2.159845" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_16">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.777858 0.199023 0.025000" rpy="0.000000 0.000000 2.159845" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.879081 0.266657 0.025000" rpy="0.000000 0.000000 2.159845" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_16">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.879081 0.266657 0.025000" rpy="0.000000 0.000000 2.159845" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.980303 0.334292 0.025000" rpy="0.000000 0.000000 2.159845" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_16">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.980303 0.334292 0.025000" rpy="0.000000 0.000000 2.159845" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.749333 0.236198 0.025000" rpy="0.000000 0.000000 2.290745" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_17">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.749333 0.236198 0.025000" rpy="0.000000 0.000000 2.290745" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.840861 0.316466 0.025000" rpy="0.000000 0.000000 2.290745" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_17">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.840861 0.316466 0.025000" rpy="0.000000 0.000000 2.290745" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.932389 0.396734 0.025000" rpy="0.000000 0.000000 2.290745" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_17">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.932389 0.396734 0.025000" rpy="0.000000 0.000000 2.290745" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.716198 0.269333 0.025000" rpy="0.000000 0.000000 2.421644" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_18">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.716198 0.269333 0.025000" rpy="0.000000 0.000000 2.421644" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.796466 0.360861 0.025000" rpy="0.000000 0.000000 2.421644" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_18">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.796466 0.360861 0.025000" rpy="0.000000 0.000000 2.421644" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.876734 0.452389 0.025000" rpy="0.000000 0.000000 2.421644" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_18">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.876734 0.452389 0.025000" rpy="0.000000 0.000000 2.421644" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.679023 0.297858 0.025000" rpy="0.000000 0.000000 2.552544" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_19">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.679023 0.297858 0.025000" rpy="0.000000 0.000000 2.552544" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.746657 0.399081 0.025000" rpy="0.000000 0.000000 2.552544" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_19">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.746657 0.399081 0.025000" rpy="0.000000 0.000000 2.552544" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.814292 0.500303 0.025000" rpy="0.000000 0.000000 2.552544" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_19">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.814292 0.500303 0.025000" rpy="0.000000 0.000000 2.552544" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.638442 0.321288 0.025000" rpy="0.000000 0.000000 2.683444" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_20">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.638442 0.321288 0.025000" rpy="0.000000 0.000000 2.683444" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.692285 0.430472 0.025000" rpy="0.000000 0.000000 2.683444" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_20">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.692285 0.430472 0.025000" rpy="0.000000 0.000000 2.683444" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.746129 0.539656 0.025000" rpy="0.000000 0.000000 2.683444" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_20">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.746129 0.539656 0.025000" rpy="0.000000 0.000000 2.683444" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.595150 0.339220 0.025000" rpy="0.000000 0.000000 2.814343" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_21">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.595150 0.339220 0.025000" rpy="0.000000 0.000000 2.814343" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.634281 0.454498 0.025000" rpy="0.000000 0.000000 2.814343" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_21">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.634281 0.454498 0.025000" rpy="0.000000 0.000000 2.814343" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.673413 0.569776 0.025000" rpy="0.000000 0.000000 2.814343" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_21">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.673413 0.569776 0.025000" rpy="0.000000 0.000000 2.814343" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.549887 0.351348 0.025000" rpy="0.000000 0.000000 2.945243" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_22">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.549887 0.351348 0.025000" rpy="0.000000 0.000000 2.945243" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.573638 0.470748 0.025000" rpy="0.000000 0.000000 2.945243" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_22">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.573638 0.470748 0.025000" rpy="0.000000 0.000000 2.945243" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.597388 0.590147 0.025000" rpy="0.000000 0.000000 2.945243" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_22">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.597388 0.590147 0.025000" rpy="0.000000 0.000000 2.945243" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.503429 0.357464 0.025000" rpy="0.000000 0.000000 3.076143" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_win_23">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.503429 0.357464 0.025000" rpy="0.000000 0.000000 3.076143" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.511392 0.478942 0.025000" rpy="0.000000 0.000000 3.076143" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wdiv_23">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.511392 0.478942 0.025000" rpy="0.000000 0.000000 3.076143" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.519354 0.600421 0.025000" rpy="0.000000 0.000000 3.076143" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_rcurve_wout_23">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.519354 0.600421 0.025000" rpy="0.000000 0.000000 3.076143" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.503429 0.357464 0.025000" rpy="0.000000 0.000000 3.207043" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_0">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.503429 0.357464 0.025000" rpy="0.000000 0.000000 3.207043" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.511392 0.478942 0.025000" rpy="0.000000 0.000000 3.207043" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_0">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.511392 0.478942 0.025000" rpy="0.000000 0.000000 3.207043" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.519354 0.600421 0.025000" rpy="0.000000 0.000000 3.207043" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_0">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.519354 0.600421 0.025000" rpy="0.000000 0.000000 3.207043" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.549887 0.351348 0.025000" rpy="0.000000 0.000000 3.337942" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_1">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.549887 0.351348 0.025000" rpy="0.000000 0.000000 3.337942" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.573638 0.470748 0.025000" rpy="0.000000 0.000000 3.337942" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_1">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.573638 0.470748 0.025000" rpy="0.000000 0.000000 3.337942" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.597388 0.590147 0.025000" rpy="0.000000 0.000000 3.337942" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_1">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.597388 0.590147 0.025000" rpy="0.000000 0.000000 3.337942" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.595150 0.339220 0.025000" rpy="0.000000 0.000000 3.468842" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_2">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.595150 0.339220 0.025000" rpy="0.000000 0.000000 3.468842" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.634281 0.454498 0.025000" rpy="0.000000 0.000000 3.468842" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_2">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.634281 0.454498 0.025000" rpy="0.000000 0.000000 3.468842" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.673413 0.569776 0.025000" rpy="0.000000 0.000000 3.468842" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_2">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.673413 0.569776 0.025000" rpy="0.000000 0.000000 3.468842" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.638442 0.321288 0.025000" rpy="0.000000 0.000000 3.599742" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_3">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.638442 0.321288 0.025000" rpy="0.000000 0.000000 3.599742" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.692285 0.430472 0.025000" rpy="0.000000 0.000000 3.599742" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_3">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.692285 0.430472 0.025000" rpy="0.000000 0.000000 3.599742" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.746129 0.539656 0.025000" rpy="0.000000 0.000000 3.599742" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_3">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.746129 0.539656 0.025000" rpy="0.000000 0.000000 3.599742" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.679023 0.297858 0.025000" rpy="0.000000 0.000000 3.730641" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_4">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.679023 0.297858 0.025000" rpy="0.000000 0.000000 3.730641" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.746657 0.399081 0.025000" rpy="0.000000 0.000000 3.730641" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_4">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.746657 0.399081 0.025000" rpy="0.000000 0.000000 3.730641" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.814292 0.500303 0.025000" rpy="0.000000 0.000000 3.730641" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_4">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.814292 0.500303 0.025000" rpy="0.000000 0.000000 3.730641" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.716198 0.269333 0.025000" rpy="0.000000 0.000000 3.861541" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_5">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.716198 0.269333 0.025000" rpy="0.000000 0.000000 3.861541" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.796466 0.360861 0.025000" rpy="0.000000 0.000000 3.861541" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_5">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.796466 0.360861 0.025000" rpy="0.000000 0.000000 3.861541" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.876734 0.452389 0.025000" rpy="0.000000 0.000000 3.861541" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_5">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.876734 0.452389 0.025000" rpy="0.000000 0.000000 3.861541" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.749333 0.236198 0.025000" rpy="0.000000 0.000000 3.992441" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_6">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.749333 0.236198 0.025000" rpy="0.000000 0.000000 3.992441" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.840861 0.316466 0.025000" rpy="0.000000 0.000000 3.992441" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_6">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.840861 0.316466 0.025000" rpy="0.000000 0.000000 3.992441" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.932389 0.396734 0.025000" rpy="0.000000 0.000000 3.992441" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_6">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.932389 0.396734 0.025000" rpy="0.000000 0.000000 3.992441" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.777858 0.199023 0.025000" rpy="0.000000 0.000000 4.123340" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_7">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.777858 0.199023 0.025000" rpy="0.000000 0.000000 4.123340" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.879081 0.266657 0.025000" rpy="0.000000 0.000000 4.123340" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_7">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.879081 0.266657 0.025000" rpy="0.000000 0.000000 4.123340" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.980303 0.334292 0.025000" rpy="0.000000 0.000000 4.123340" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_7">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.980303 0.334292 0.025000" rpy="0.000000 0.000000 4.123340" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.801288 0.158442 0.025000" rpy="0.000000 0.000000 4.254240" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_8">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.801288 0.158442 0.025000" rpy="0.000000 0.000000 4.254240" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.910472 0.212285 0.025000" rpy="0.000000 0.000000 4.254240" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_8">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.910472 0.212285 0.025000" rpy="0.000000 0.000000 4.254240" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.019656 0.266129 0.025000" rpy="0.000000 0.000000 4.254240" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_8">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.019656 0.266129 0.025000" rpy="0.000000 0.000000 4.254240" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.819220 0.115150 0.025000" rpy="0.000000 0.000000 4.385140" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_9">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.819220 0.115150 0.025000" rpy="0.000000 0.000000 4.385140" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.934498 0.154281 0.025000" rpy="0.000000 0.000000 4.385140" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_9">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.934498 0.154281 0.025000" rpy="0.000000 0.000000 4.385140" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.049776 0.193413 0.025000" rpy="0.000000 0.000000 4.385140" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_9">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.049776 0.193413 0.025000" rpy="0.000000 0.000000 4.385140" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.831348 0.069887 0.025000" rpy="0.000000 0.000000 4.516039" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_10">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.831348 0.069887 0.025000" rpy="0.000000 0.000000 4.516039" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.950748 0.093638 0.025000" rpy="0.000000 0.000000 4.516039" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_10">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.950748 0.093638 0.025000" rpy="0.000000 0.000000 4.516039" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.070147 0.117388 0.025000" rpy="0.000000 0.000000 4.516039" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_10">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.070147 0.117388 0.025000" rpy="0.000000 0.000000 4.516039" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.837464 0.023429 0.025000" rpy="0.000000 0.000000 4.646939" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_11">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.837464 0.023429 0.025000" rpy="0.000000 0.000000 4.646939" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.958942 0.031392 0.025000" rpy="0.000000 0.000000 4.646939" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_11">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.958942 0.031392 0.025000" rpy="0.000000 0.000000 4.646939" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.080421 0.039354 0.025000" rpy="0.000000 0.000000 4.646939" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_11">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.080421 0.039354 0.025000" rpy="0.000000 0.000000 4.646939" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.837464 -0.023429 0.025000" rpy="0.000000 0.000000 4.777839" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_12">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.837464 -0.023429 0.025000" rpy="0.000000 0.000000 4.777839" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.958942 -0.031392 0.025000" rpy="0.000000 0.000000 4.777839" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_12">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.958942 -0.031392 0.025000" rpy="0.000000 0.000000 4.777839" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.080421 -0.039354 0.025000" rpy="0.000000 0.000000 4.777839" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_12">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.080421 -0.039354 0.025000" rpy="0.000000 0.000000 4.777839" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.831348 -0.069887 0.025000" rpy="0.000000 0.000000 4.908739" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_13">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.831348 -0.069887 0.025000" rpy="0.000000 0.000000 4.908739" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.950748 -0.093638 0.025000" rpy="0.000000 0.000000 4.908739" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_13">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.950748 -0.093638 0.025000" rpy="0.000000 0.000000 4.908739" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.070147 -0.117388 0.025000" rpy="0.000000 0.000000 4.908739" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_13">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.070147 -0.117388 0.025000" rpy="0.000000 0.000000 4.908739" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.819220 -0.115150 0.025000" rpy="0.000000 0.000000 5.039638" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_14">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.819220 -0.115150 0.025000" rpy="0.000000 0.000000 5.039638" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.934498 -0.154281 0.025000" rpy="0.000000 0.000000 5.039638" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_14">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.934498 -0.154281 0.025000" rpy="0.000000 0.000000 5.039638" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.049776 -0.193413 0.025000" rpy="0.000000 0.000000 5.039638" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_14">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.049776 -0.193413 0.025000" rpy="0.000000 0.000000 5.039638" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.801288 -0.158442 0.025000" rpy="0.000000 0.000000 5.170538" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_15">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.801288 -0.158442 0.025000" rpy="0.000000 0.000000 5.170538" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.910472 -0.212285 0.025000" rpy="0.000000 0.000000 5.170538" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_15">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.910472 -0.212285 0.025000" rpy="0.000000 0.000000 5.170538" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-1.019656 -0.266129 0.025000" rpy="0.000000 0.000000 5.170538" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_15">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.019656 -0.266129 0.025000" rpy="0.000000 0.000000 5.170538" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.777858 -0.199023 0.025000" rpy="0.000000 0.000000 5.301438" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_16">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.777858 -0.199023 0.025000" rpy="0.000000 0.000000 5.301438" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.879081 -0.266657 0.025000" rpy="0.000000 0.000000 5.301438" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_16">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.879081 -0.266657 0.025000" rpy="0.000000 0.000000 5.301438" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.980303 -0.334292 0.025000" rpy="0.000000 0.000000 5.301438" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_16">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.980303 -0.334292 0.025000" rpy="0.000000 0.000000 5.301438" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.749333 -0.236198 0.025000" rpy="0.000000 0.000000 5.432337" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_17">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.749333 -0.236198 0.025000" rpy="0.000000 0.000000 5.432337" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.840861 -0.316466 0.025000" rpy="0.000000 0.000000 5.432337" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_17">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.840861 -0.316466 0.025000" rpy="0.000000 0.000000 5.432337" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.932389 -0.396734 0.025000" rpy="0.000000 0.000000 5.432337" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_17">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.932389 -0.396734 0.025000" rpy="0.000000 0.000000 5.432337" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.716198 -0.269333 0.025000" rpy="0.000000 0.000000 5.563237" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_18">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.716198 -0.269333 0.025000" rpy="0.000000 0.000000 5.563237" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.796466 -0.360861 0.025000" rpy="0.000000 0.000000 5.563237" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_18">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.796466 -0.360861 0.025000" rpy="0.000000 0.000000 5.563237" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.876734 -0.452389 0.025000" rpy="0.000000 0.000000 5.563237" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_18">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.876734 -0.452389 0.025000" rpy="0.000000 0.000000 5.563237" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.679023 -0.297858 0.025000" rpy="0.000000 0.000000 5.694137" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_19">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.679023 -0.297858 0.025000" rpy="0.000000 0.000000 5.694137" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.746657 -0.399081 0.025000" rpy="0.000000 0.000000 5.694137" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_19">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.746657 -0.399081 0.025000" rpy="0.000000 0.000000 5.694137" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.814292 -0.500303 0.025000" rpy="0.000000 0.000000 5.694137" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_19">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.814292 -0.500303 0.025000" rpy="0.000000 0.000000 5.694137" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.638442 -0.321288 0.025000" rpy="0.000000 0.000000 5.825036" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_20">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.638442 -0.321288 0.025000" rpy="0.000000 0.000000 5.825036" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.692285 -0.430472 0.025000" rpy="0.000000 0.000000 5.825036" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_20">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.692285 -0.430472 0.025000" rpy="0.000000 0.000000 5.825036" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.746129 -0.539656 0.025000" rpy="0.000000 0.000000 5.825036" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_20">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.746129 -0.539656 0.025000" rpy="0.000000 0.000000 5.825036" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.595150 -0.339220 0.025000" rpy="0.000000 0.000000 5.955936" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_21">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.595150 -0.339220 0.025000" rpy="0.000000 0.000000 5.955936" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.634281 -0.454498 0.025000" rpy="0.000000 0.000000 5.955936" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_21">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.634281 -0.454498 0.025000" rpy="0.000000 0.000000 5.955936" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.673413 -0.569776 0.025000" rpy="0.000000 0.000000 5.955936" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_21">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.673413 -0.569776 0.025000" rpy="0.000000 0.000000 5.955936" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.549887 -0.351348 0.025000" rpy="0.000000 0.000000 6.086836" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_22">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.549887 -0.351348 0.025000" rpy="0.000000 0.000000 6.086836" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.573638 -0.470748 0.025000" rpy="0.000000 0.000000 6.086836" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_22">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.573638 -0.470748 0.025000" rpy="0.000000 0.000000 6.086836" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.597388 -0.590147 0.025000" rpy="0.000000 0.000000 6.086836" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_22">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.597388 -0.590147 0.025000" rpy="0.000000 0.000000 6.086836" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.503429 -0.357464 0.025000" rpy="0.000000 0.000000 6.217735" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_win_23">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.503429 -0.357464 0.025000" rpy="0.000000 0.000000 6.217735" />
+      <geometry>
+        <box size="0.048459 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.511392 -0.478942 0.025000" rpy="0.000000 0.000000 6.217735" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wdiv_23">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.511392 -0.478942 0.025000" rpy="0.000000 0.000000 6.217735" />
+      <geometry>
+        <box size="0.064418 0.004000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.519354 -0.600421 0.025000" rpy="0.000000 0.000000 6.217735" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lcurve_wout_23">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.519354 -0.600421 0.025000" rpy="0.000000 0.000000 6.217735" />
+      <geometry>
+        <box size="0.080376 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.465706 0.478000 0.026567" rpy="0.000000 -0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_0_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.465706 0.478000 0.026567" rpy="0.000000 -0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.465706 0.603000 0.026567" rpy="0.000000 -0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_0_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.465706 0.603000 0.026567" rpy="0.000000 -0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.463200 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_0_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.463200 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.463200 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_0_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.463200 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.436478 0.478000 0.032228" rpy="0.000000 -0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_1_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.436478 0.478000 0.032228" rpy="0.000000 -0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.436478 0.603000 0.032228" rpy="0.000000 -0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_1_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.436478 0.603000 0.032228" rpy="0.000000 -0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.429600 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_1_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.429600 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.429600 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_1_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.429600 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.403672 0.478000 0.042210" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_2_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.403672 0.478000 0.042210" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.403672 0.603000 0.042210" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_2_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.403672 0.603000 0.042210" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.396000 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_2_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.396000 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.396000 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_2_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.396000 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.370072 0.478000 0.053044" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_3_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.370072 0.478000 0.053044" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.370072 0.603000 0.053044" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_3_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.370072 0.603000 0.053044" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.362400 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_3_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.362400 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.362400 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_3_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.362400 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.336472 0.478000 0.063877" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_4_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.336472 0.478000 0.063877" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.336472 0.603000 0.063877" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_4_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.336472 0.603000 0.063877" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.328800 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_4_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.328800 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.328800 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_4_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.328800 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.302872 0.478000 0.074710" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_5_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.302872 0.478000 0.074710" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.302872 0.603000 0.074710" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_5_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.302872 0.603000 0.074710" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.295200 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_5_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.295200 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.295200 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_5_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.295200 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.269272 0.478000 0.085544" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_6_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.269272 0.478000 0.085544" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.269272 0.603000 0.085544" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_6_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.269272 0.603000 0.085544" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.261600 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_6_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.261600 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.261600 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_6_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.261600 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.235672 0.478000 0.096377" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_7_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.235672 0.478000 0.096377" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.235672 0.603000 0.096377" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_7_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.235672 0.603000 0.096377" rpy="0.000000 -0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.228000 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_7_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.228000 0.359000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.228000 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_7_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.228000 0.484000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.194995 0.476528 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_8_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.194995 0.476528 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.185165 0.601140 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_8_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.185165 0.601140 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.185165 0.360860 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_8_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.185165 0.360860 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.194995 0.485472 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_8_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.194995 0.485472 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.160925 0.471531 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_9_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.160925 0.471531 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.134755 0.593761 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_9_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.134755 0.593761 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.134755 0.368239 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_9_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.134755 0.368239 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.160925 0.490469 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_9_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.160925 0.490469 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.124407 0.461857 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_10_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.124407 0.461857 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.086793 0.581063 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_10_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.086793 0.581063 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.086793 0.380937 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_10_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.086793 0.380937 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.124407 0.500143 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_10_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.124407 0.500143 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.085721 0.448341 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_11_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.085721 0.448341 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.040999 0.565067 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_11_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.040999 0.565067 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.040999 0.396933 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_11_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.040999 0.396933 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.085721 0.513659 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_11_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.085721 0.513659 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.045172 0.432120 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_12_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.045172 0.432120 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.002932 0.547492 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_12_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.002932 0.547492 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.002932 0.414508 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_12_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.002932 0.414508 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.045172 0.529880 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_12_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.045172 0.529880 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.002932 0.414508 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_13_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.002932 0.414508 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.045172 0.529880 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_13_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.045172 0.529880 0.103000" rpy="0.000000 -0.000000 -2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.045172 0.432120 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_13_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.045172 0.432120 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.002932 0.547492 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_13_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.002932 0.547492 0.025000" rpy="0.000000 -0.000000 2.746559" />
+      <geometry>
+        <box size="0.047265 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.040999 0.396933 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_14_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.040999 0.396933 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.085721 0.513659 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_14_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.085721 0.513659 0.103000" rpy="0.000000 -0.000000 -2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.085721 0.448341 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_14_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.085721 0.448341 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.040999 0.565067 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_14_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.040999 0.565067 0.025000" rpy="0.000000 -0.000000 2.775701" />
+      <geometry>
+        <box size="0.046734 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.086793 0.380937 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_15_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.086793 0.380937 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.124407 0.500143 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_15_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.124407 0.500143 0.103000" rpy="0.000000 -0.000000 -2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.124407 0.461857 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_15_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.124407 0.461857 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.086793 0.581063 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_15_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.086793 0.581063 0.025000" rpy="0.000000 -0.000000 2.835949" />
+      <geometry>
+        <box size="0.045793 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.134755 0.368239 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_16_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.134755 0.368239 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.160925 0.490469 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_16_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.160925 0.490469 0.103000" rpy="0.000000 -0.000000 -2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.160925 0.471531 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_16_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.160925 0.471531 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.134755 0.593761 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_16_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.134755 0.593761 0.025000" rpy="0.000000 -0.000000 2.930667" />
+      <geometry>
+        <box size="0.044697 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.185165 0.360860 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_17_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.185165 0.360860 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.194995 0.485472 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_17_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.194995 0.485472 0.103000" rpy="0.000000 -0.000000 -3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.194995 0.476528 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_17_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.194995 0.476528 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.185165 0.601140 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_17_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.185165 0.601140 0.025000" rpy="0.000000 -0.000000 3.062873" />
+      <geometry>
+        <box size="0.043871 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.235672 0.359000 0.096377" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_18_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.235672 0.359000 0.096377" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.235672 0.484000 0.096377" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_18_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.235672 0.484000 0.096377" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.228000 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_18_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.228000 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.228000 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_18_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.228000 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.269272 0.359000 0.085544" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_19_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.269272 0.359000 0.085544" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.269272 0.484000 0.085544" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_19_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.269272 0.484000 0.085544" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.261600 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_19_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.261600 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.261600 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_19_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.261600 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.302872 0.359000 0.074710" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_20_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.302872 0.359000 0.074710" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.302872 0.484000 0.074710" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_20_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.302872 0.484000 0.074710" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.295200 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_20_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.295200 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.295200 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_20_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.295200 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.336472 0.359000 0.063877" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_21_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.336472 0.359000 0.063877" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.336472 0.484000 0.063877" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_21_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.336472 0.484000 0.063877" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.328800 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_21_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.328800 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.328800 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_21_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.328800 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.370072 0.359000 0.053044" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_22_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.370072 0.359000 0.053044" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.370072 0.484000 0.053044" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_22_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.370072 0.484000 0.053044" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.362400 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_22_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.362400 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.362400 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_22_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.362400 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.403672 0.359000 0.042210" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_23_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.403672 0.359000 0.042210" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.403672 0.484000 0.042210" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_23_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.403672 0.484000 0.042210" rpy="0.000000 0.311897 3.141593" />
+      <geometry>
+        <box size="0.036803 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.396000 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_23_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.396000 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.396000 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_23_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.396000 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.436478 0.359000 0.032228" rpy="0.000000 0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_24_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.436478 0.359000 0.032228" rpy="0.000000 0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.436478 0.484000 0.032228" rpy="0.000000 0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_24_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.436478 0.484000 0.032228" rpy="0.000000 0.278701 3.141593" />
+      <geometry>
+        <box size="0.036449 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.429600 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_24_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.429600 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.429600 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_24_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.429600 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.465706 0.359000 0.026567" rpy="0.000000 0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_25_lwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.465706 0.359000 0.026567" rpy="0.000000 0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.465706 0.484000 0.026567" rpy="0.000000 0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_over_25_rwall">
+        <color rgba="0.900 0.900 0.920 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.465706 0.484000 0.026567" rpy="0.000000 0.100418 3.141593" />
+      <geometry>
+        <box size="0.035270 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.463200 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_25_lwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.463200 0.478000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.463200 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+      <material name="mat_lc_under_25_rwall">
+        <color rgba="0.250 0.270 0.300 1.000" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.463200 0.603000 0.025000" rpy="0.000000 -0.000000 3.141593" />
+      <geometry>
+        <box size="0.035100 0.010000 0.050000" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

@@ -1,0 +1,250 @@
+<?xml version="1.0"?>
+<robot name="mini4wd_ma">
+  <material name="ma_chassis">
+    <color rgba="0.16 0.18 0.22 1.0"/>
+  </material>
+  <material name="ma_body">
+    <color rgba="0.92 0.22 0.16 1.0"/>
+  </material>
+  <material name="ma_tire">
+    <color rgba="0.08 0.08 0.10 1.0"/>
+  </material>
+  <material name="ma_roller">
+    <color rgba="0.20 0.72 0.92 1.0"/>
+  </material>
+
+  <!-- MA Chassis + body + XIAO MG24 + 2x Ni-MH (total ~0.143 kg) -->
+  <!-- Base link mass 0.115 kg, overall chassis width 0.048 m (2 mm clearance to wheels at y=+/-0.031) -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 -0.002" rpy="0 0 0"/>
+      <mass value="0.115"/>
+      <inertia ixx="4.2e-5" ixy="0" ixz="0" iyy="1.8e-4" iyz="0" izz="1.9e-4"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.004" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.130 0.048 0.016"/>
+      </geometry>
+      <material name="ma_chassis"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.004" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.130 0.048 0.016"/>
+      </geometry>
+    </collision>
+    <!-- Low-profile aerodynamic body + electronics visual/collision -->
+    <visual>
+      <origin xyz="-0.005 0 0.018" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.108 0.046 0.014"/>
+      </geometry>
+      <material name="ma_body"/>
+    </visual>
+    <collision>
+      <origin xyz="-0.005 0 0.018" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.108 0.046 0.014"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- 4x 26 mm wheels (r=0.013 m, width=0.010 m, mass=0.005 kg) -->
+  <link name="fl_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.005"/>
+      <inertia ixx="2.53e-7" ixy="0" ixz="0" iyy="2.53e-7" iyz="0" izz="4.23e-7"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+      <material name="ma_tire"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+    </collision>
+  </link>
+
+  <link name="fr_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.005"/>
+      <inertia ixx="2.53e-7" ixy="0" ixz="0" iyy="2.53e-7" iyz="0" izz="4.23e-7"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+      <material name="ma_tire"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+    </collision>
+  </link>
+
+  <link name="rl_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.005"/>
+      <inertia ixx="2.53e-7" ixy="0" ixz="0" iyy="2.53e-7" iyz="0" izz="4.23e-7"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+      <material name="ma_tire"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+    </collision>
+  </link>
+
+  <link name="rr_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.005"/>
+      <inertia ixx="2.53e-7" ixy="0" ixz="0" iyy="2.53e-7" iyz="0" izz="4.23e-7"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+      <material name="ma_tire"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry><cylinder radius="0.013" length="0.010"/></geometry>
+    </collision>
+  </link>
+
+  <!-- 4x 19 mm guide rollers (r=0.0095 m, h=0.016 m, outer width=0.104 m) -->
+  <link name="fl_roller">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="8.8e-8" ixy="0" ixz="0" iyy="8.8e-8" iyz="0" izz="9.0e-8"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+      <material name="ma_roller"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+    </collision>
+  </link>
+
+  <link name="fr_roller">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="8.8e-8" ixy="0" ixz="0" iyy="8.8e-8" iyz="0" izz="9.0e-8"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+      <material name="ma_roller"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+    </collision>
+  </link>
+
+  <link name="rl_roller">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="8.8e-8" ixy="0" ixz="0" iyy="8.8e-8" iyz="0" izz="9.0e-8"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+      <material name="ma_roller"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+    </collision>
+  </link>
+
+  <link name="rr_roller">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.002"/>
+      <inertia ixx="8.8e-8" ixy="0" ixz="0" iyy="8.8e-8" iyz="0" izz="9.0e-8"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+      <material name="ma_roller"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.0095" length="0.016"/></geometry>
+    </collision>
+  </link>
+
+  <!-- Wheel joints (80 mm wheelbase, 62 mm track) -->
+  <joint name="fl_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="fl_wheel"/>
+    <origin xyz="0.040 0.031 -0.005" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+  <joint name="fr_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="fr_wheel"/>
+    <origin xyz="0.040 -0.031 -0.005" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+  <joint name="rl_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rl_wheel"/>
+    <origin xyz="-0.040 0.031 -0.005" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+  <joint name="rr_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rr_wheel"/>
+    <origin xyz="-0.040 -0.031 -0.005" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+
+  <!-- Free-spinning guide roller joints (outer width 104 mm) -->
+  <joint name="fl_roller_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="fl_roller"/>
+    <origin xyz="0.068 0.0425 0.004" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+  <joint name="fr_roller_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="fr_roller"/>
+    <origin xyz="0.068 -0.0425 0.004" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+  <joint name="rl_roller_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rl_roller"/>
+    <origin xyz="-0.068 0.0425 0.004" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+  <joint name="rr_roller_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rr_roller"/>
+    <origin xyz="-0.068 -0.0425 0.004" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <dynamics damping="1e-5" friction="0.0"/>
+  </joint>
+</robot>

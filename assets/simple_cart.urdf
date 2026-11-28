@@ -1,0 +1,155 @@
+<?xml version="1.0"?>
+<robot name="simple_cart">
+  <material name="chassis_blue">
+    <color rgba="0.15 0.45 0.85 1.0"/>
+  </material>
+  <material name="wheel_dark">
+    <color rgba="0.15 0.15 0.18 1.0"/>
+  </material>
+
+  <!-- Chassis: box 0.24 x 0.14 x 0.04 m, mass 0.40 kg -->
+  <!-- Ixx = 1/12 * 0.40 * (0.14^2 + 0.04^2) = 0.0007067 -->
+  <!-- Iyy = 1/12 * 0.40 * (0.24^2 + 0.04^2) = 0.0019733 -->
+  <!-- Izz = 1/12 * 0.40 * (0.24^2 + 0.14^2) = 0.0025733 -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.40"/>
+      <inertia ixx="0.0007067" ixy="0" ixz="0" iyy="0.0019733" iyz="0" izz="0.0025733"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.24 0.14 0.04"/>
+      </geometry>
+      <material name="chassis_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.24 0.14 0.04"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Wheel dimensions: radius r=0.03 m, length h=0.02 m, mass m=0.04 kg -->
+  <!-- Cylinder along local Z, rotated by rpy=(pi/2, 0, 0) so axis is Y: -->
+  <!-- Ixx_local = Iyy_local = 1/12 * m * (3*r^2 + h^2) = 1/12 * 0.04 * (0.0027 + 0.0004) = 1.0333e-5 -->
+  <!-- Izz_local = 1/2 * m * r^2 = 0.5 * 0.04 * 0.0009 = 1.8e-5 -->
+
+  <link name="fl_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.04"/>
+      <inertia ixx="1.0333e-5" ixy="0" ixz="0" iyy="1.0333e-5" iyz="0" izz="1.8e-5"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+      <material name="wheel_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="fr_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.04"/>
+      <inertia ixx="1.0333e-5" ixy="0" ixz="0" iyy="1.0333e-5" iyz="0" izz="1.8e-5"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+      <material name="wheel_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rl_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.04"/>
+      <inertia ixx="1.0333e-5" ixy="0" ixz="0" iyy="1.0333e-5" iyz="0" izz="1.8e-5"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+      <material name="wheel_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="rr_wheel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <mass value="0.04"/>
+      <inertia ixx="1.0333e-5" ixy="0" ixz="0" iyy="1.0333e-5" iyz="0" izz="1.8e-5"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+      <material name="wheel_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0"/>
+      <geometry>
+        <cylinder radius="0.03" length="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="fl_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="fl_wheel"/>
+    <origin xyz="0.08 0.085 -0.015" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="0.005" friction="0.0"/>
+  </joint>
+
+  <joint name="fr_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="fr_wheel"/>
+    <origin xyz="0.08 -0.085 -0.015" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="0.005" friction="0.0"/>
+  </joint>
+
+  <joint name="rl_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rl_wheel"/>
+    <origin xyz="-0.08 0.085 -0.015" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="0.005" friction="0.0"/>
+  </joint>
+
+  <joint name="rr_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="rr_wheel"/>
+    <origin xyz="-0.08 -0.085 -0.015" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <dynamics damping="0.005" friction="0.0"/>
+  </joint>
+</robot>
