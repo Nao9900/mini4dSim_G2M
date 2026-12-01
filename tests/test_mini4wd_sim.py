@@ -1,9 +1,15 @@
 """Genesis physics integration tests for MA-chassis Mini 4WD + roofless 3D LC (T2-4)."""
 
 import math
+import numpy as np
 import pytest
 
-from mini4dsim.sim.mini4wd_sim import Mini4wdSimCore, is_course_out
+from mini4dsim.sim.mini4wd_sim import (
+    CHASSIS_FRICTION,
+    ROLLER_FRICTION,
+    Mini4wdSimCore,
+    is_course_out,
+)
 
 
 def test_mini4wd_two_laps_through_3d_lc_and_imu() -> None:
@@ -105,5 +111,42 @@ def test_high_speed_course_out_without_roof() -> None:
             f"pos=({course_out_state.pos_x:.3f}, {course_out_state.pos_y:.3f}, {course_out_state.pos_z:.3f}) "
             f"rpy=({course_out_state.roll:.2f}, {course_out_state.pitch:.2f}, {course_out_state.yaw:.2f})"
         )
+    finally:
+        sim.close()
+
+
+def test_guide_rollers_spin_freely_on_corner_wall_contact() -> None:
+    sim = Mini4wdSimCore(dt=0.01, show_viewer=False, backend="cuda", motor_preset="torque_tuned")
+    try:
+        s0 = sim.reset()
+        assert float(sim.car.get_link("fl_wheel").geoms[0].get_friction()) == pytest.approx(1.0, abs=1e-4)
+        assert float(sim.car.get_link("fl_roller").geoms[0].get_friction()) == pytest.approx(ROLLER_FRICTION, abs=1e-4)
+        assert float(sim.car.get_link("base_link").geoms[0].get_friction()) == pytest.approx(CHASSIS_FRICTION, abs=1e-4)
+
+        fr_omegas: list[float] = []
+        rolls: list[float] = [s0.roll]
+        ays: list[float] = []
+        speeds: list[float] = []
+
+        for _ in range(350):
+            st = sim.step(pwm_duty=0.65, brake_en=True)
+            assert not is_course_out(st), f"Unexpected course-out at t={st.sim_time:.2f}s"
+            r_vel = sim.car.get_dofs_velocity(dofs_idx_local=sim.roller_dofs).cpu().numpy()
+            fr_omegas.append(abs(float(r_vel[1])))
+            rolls.append(abs(st.roll))
+            ays.append(st.imu_ay)
+            speeds.append(st.wheel_speed)
+
+        max_fr_omega = max(fr_omegas)
+        mean_fr_omega = float(np.mean(fr_omegas))
+        max_roll = max(rolls)
+        ay_drms = float(np.sqrt(np.mean(np.diff(np.array(ays)) ** 2)))
+        print(
+            f"[T2-4 rollers] mean_spd={np.mean(speeds):.3f}m/s fr_max_omega={max_fr_omega:.1f}rad/s "
+            f"fr_mean_omega={mean_fr_omega:.1f}rad/s max|roll|={max_roll:.3f} ay_drms={ay_drms:.2f}"
+        )
+        assert max_roll < 0.15, f"Excessive body roll on corner impact: {max_roll:.3f} rad"
+        assert max_fr_omega > 100.0, f"Expected fr_roller spin > 100 rad/s, got {max_fr_omega:.1f}"
+        assert mean_fr_omega > 80.0, f"Expected sustained fr_roller spin > 80 rad/s, got {mean_fr_omega:.1f}"
     finally:
         sim.close()

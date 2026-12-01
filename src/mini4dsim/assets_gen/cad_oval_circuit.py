@@ -205,7 +205,7 @@ def _fit_floor_box(mesh: trimesh.Trimesh, face_ids: list[int], idx: int) -> _Box
 
 def _fit_wall_boxes(mesh: trimesh.Trimesh, wall_indices: np.ndarray) -> list[_BoxSpec]:
     """Build deduplicated solid wall collision boxes from CAD vertical wall faces."""
-    groups = _pair_coplanar_faces(mesh, wall_indices, normal_dot_min=0.995)
+    groups = _pair_coplanar_faces(mesh, wall_indices, normal_dot_min=0.9998)
     normals = mesh.face_normals
     group_info: list[tuple[np.ndarray, np.ndarray, np.ndarray]] = []
     for g in groups:
@@ -226,12 +226,12 @@ def _fit_wall_boxes(mesh: trimesh.Trimesh, wall_indices: np.ndarray) -> list[_Bo
 
         # Try to match opposite face of the same ~1.6 mm CAD wall
         best_j = None
-        best_dist = 0.030
+        best_dist = 0.012
         for j in range(i + 1, len(group_info)):
             if used[j]:
                 continue
             _, n_b, center_b = group_info[j]
-            if float(np.dot(n_a, n_b)) > -0.95:
+            if float(np.dot(n_a, n_b)) > -0.98:
                 continue
             delta = center_b - center_a
             perp_dist = abs(float(np.dot(delta, n_a)))
@@ -267,8 +267,8 @@ def _fit_wall_boxes(mesh: trimesh.Trimesh, wall_indices: np.ndarray) -> list[_Bo
         pu_min, py_min, pz_min = float(local[:, 0].min()), float(local[:, 1].min()), float(local[:, 2].min())
         pu_max, py_max, pz_max = float(local[:, 0].max()), float(local[:, 1].max()), float(local[:, 2].max())
 
-        lu = max(pu_max - pu_min, 0.004) + 0.002
-        ly = max(py_max - py_min, 0.004)
+        lu = max(pu_max - pu_min, 0.004) + 0.001
+        ly = max(py_max - py_min, 0.003)
         lz = max(pz_max - pz_min, 0.010)
         if best_j is None:
             # Single unmatched wall face: offset slightly into wall body
@@ -314,31 +314,18 @@ def _write_collision_urdf(boxes: list[_BoxSpec], robot_name: str, urdf_path: Pat
     tree.write(urdf_path, encoding="utf-8", xml_declaration=True)
 
 
-def import_oval_cad_from_zip(
-    zip_path: Path,
+def rebuild_cad_collision_urdfs(
     output_dir: Path = DEFAULT_COURSE_DIR,
 ) -> CadCircuitMetadata:
-    """Import Blender CAD OBJ/MTL from zip and build visual OBJ + floor/wall collision URDFs."""
-    zip_path = Path(zip_path)
+    """Rebuild analytical floor/wall collision URDFs from an existing oval_home_cad.obj."""
     output_dir = Path(output_dir)
-    if not zip_path.exists():
-        raise FileNotFoundError(f"CAD zip not found: {zip_path}")
-    output_dir.mkdir(parents=True, exist_ok=True)
-
-    with zipfile.ZipFile(zip_path, "r") as zf:
-        obj_names = [i.filename for i in zf.infolist() if not i.is_dir() and i.filename.lower().endswith(".obj")]
-        mtl_names = [i.filename for i in zf.infolist() if not i.is_dir() and i.filename.lower().endswith(".mtl")]
-        if not obj_names or not mtl_names:
-            raise ValueError(f"Expected .obj and .mtl inside {zip_path}")
-        obj_bytes = zf.read(obj_names[0])
-        mtl_bytes = zf.read(mtl_names[0])
-
     mtl_out = output_dir / "oval_home_cad.mtl"
     obj_out = output_dir / "oval_home_cad.obj"
     floor_urdf_out = output_dir / "oval_home_cad_floor_col.urdf"
     walls_urdf_out = output_dir / "oval_home_cad_walls_col.urdf"
 
-    _convert_mtl_and_obj(mtl_bytes, obj_bytes, mtl_out, obj_out)
+    if not obj_out.exists():
+        raise FileNotFoundError(f"CAD visual OBJ not found: {obj_out}")
 
     mesh = trimesh.load(obj_out, force="mesh")
     mesh.merge_vertices()
@@ -371,6 +358,32 @@ def import_oval_cad_from_zip(
         num_floor_boxes=len(floor_boxes),
         num_wall_boxes=len(wall_boxes),
     )
+
+
+def import_oval_cad_from_zip(
+    zip_path: Path,
+    output_dir: Path = DEFAULT_COURSE_DIR,
+) -> CadCircuitMetadata:
+    """Import Blender CAD OBJ/MTL from zip and build visual OBJ + floor/wall collision URDFs."""
+    zip_path = Path(zip_path)
+    output_dir = Path(output_dir)
+    if not zip_path.exists():
+        raise FileNotFoundError(f"CAD zip not found: {zip_path}")
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    with zipfile.ZipFile(zip_path, "r") as zf:
+        obj_names = [i.filename for i in zf.infolist() if not i.is_dir() and i.filename.lower().endswith(".obj")]
+        mtl_names = [i.filename for i in zf.infolist() if not i.is_dir() and i.filename.lower().endswith(".mtl")]
+        if not obj_names or not mtl_names:
+            raise ValueError(f"Expected .obj and .mtl inside {zip_path}")
+        obj_bytes = zf.read(obj_names[0])
+        mtl_bytes = zf.read(mtl_names[0])
+
+    mtl_out = output_dir / "oval_home_cad.mtl"
+    obj_out = output_dir / "oval_home_cad.obj"
+
+    _convert_mtl_and_obj(mtl_bytes, obj_bytes, mtl_out, obj_out)
+    return rebuild_cad_collision_urdfs(output_dir)
 
 
 def ensure_cad_oval_circuit(

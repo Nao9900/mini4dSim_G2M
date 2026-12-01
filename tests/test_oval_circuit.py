@@ -1,6 +1,9 @@
 """Unit tests for Tamiya 94893 Oval Home Circuit mesh/URDF generator (T2-2)."""
 
+import math
 from pathlib import Path
+import xml.etree.ElementTree as ET
+
 import numpy as np
 import trimesh
 
@@ -43,3 +46,13 @@ def test_cad_oval_circuit_assets_valid() -> None:
     assert meta.lc_max_z_m >= 0.080
     assert meta.num_floor_boxes > 100
     assert meta.num_wall_boxes > 100
+
+    tree = ET.parse(meta.walls_col_urdf_path)
+    outer_curve_sizes = []
+    for col in tree.findall(".//collision"):
+        pos = [float(v) for v in col.find("origin").attrib["xyz"].split()]
+        size = [float(v) for v in col.find("geometry/box").attrib["size"].split()]
+        if pos[0] < -0.48 and pos[1] > 0.0 and math.hypot(pos[0] + 0.48, pos[1]) > 0.55:
+            outer_curve_sizes.append(size[0])
+    assert len(outer_curve_sizes) >= 15
+    assert max(outer_curve_sizes) < 0.055, f"Overlapping outer-curve wall box found: {max(outer_curve_sizes)}"

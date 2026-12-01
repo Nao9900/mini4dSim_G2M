@@ -28,7 +28,13 @@ DEFAULT_COURSE_DIR = ASSETS_DIR / "courses"
 
 WHEEL_JOINTS = ["fl_wheel_joint", "fr_wheel_joint", "rl_wheel_joint", "rr_wheel_joint"]
 ROLLER_JOINTS = ["fl_roller_joint", "fr_roller_joint", "rl_roller_joint", "rr_roller_joint"]
+ROLLER_LINKS = ["fl_roller", "fr_roller", "rl_roller", "rr_roller"]
 WHEEL_RADIUS_M = 0.013
+
+ROLLER_FRICTION = 0.12
+CHASSIS_FRICTION = 0.15
+ROLLER_DAMPING = 1.0e-7
+ROLLER_SOL_PARAMS = np.array([0.025, 1.3, 0.9, 0.95, 0.001, 0.5, 2.0], dtype=np.float32)
 
 
 def _quat_wxyz_to_rot_and_rpy(quat: np.ndarray) -> tuple[np.ndarray, tuple[float, float, float]]:
@@ -204,7 +210,19 @@ class Mini4wdSimCore:
         nr = len(self.roller_dofs)
         self.car.set_dofs_kp(np.zeros(nr, dtype=np.float32), dofs_idx_local=self.roller_dofs)
         self.car.set_dofs_kv(np.zeros(nr, dtype=np.float32), dofs_idx_local=self.roller_dofs)
+        self.car.set_dofs_damping(np.full(nr, ROLLER_DAMPING, dtype=np.float32), dofs_idx_local=self.roller_dofs)
         self.car.set_dofs_armature(np.full(nr, 1.0e-7, dtype=np.float32), dofs_idx_local=self.roller_dofs)
+
+        self._configure_contact_materials()
+
+    def _configure_contact_materials(self) -> None:
+        """Separate tire grip from low-friction rolling/sliding bumpers and compliant rollers."""
+        for g in self.car.get_link("base_link").geoms:
+            g.set_friction(CHASSIS_FRICTION)
+        for name in ROLLER_LINKS:
+            for g in self.car.get_link(name).geoms:
+                g.set_friction(ROLLER_FRICTION)
+                g.set_sol_params(ROLLER_SOL_PARAMS)
 
     def reset(self) -> Mini4wdStatePacket:
         """Reset Mini 4WD to start line at t=0."""
